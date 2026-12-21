@@ -6,6 +6,9 @@ StudyNotes is a Windows desktop productivity planner designed to keep your sched
 
 **Version:** 1.0.0 RC2 · **Platform:** Windows 10/11 (testing pending) · **Architecture:** PowerShell 5.1 + WPF
 
+## Preview
+![Desktop Preview](Screenshot 2026-12-21 181000.png)
+
 ## Features
 
 - Multiple independent, translucent desktop boards with custom titles and date ranges.
