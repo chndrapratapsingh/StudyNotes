@@ -1,0 +1,2 @@
+# Privacy notice (release candidate)
+StudyNotes stores tasks, dates, completion status, appearance, window geometry, backups and diagnostic logs locally in %LOCALAPPDATA%\GateDesktopTracker. The supplied application has no account, telemetry or network service. Local files are not encrypted by StudyNotes. Uninstallation retains saved data; after exiting the application, users may manually delete the data folder to remove it, including backups. Do not share diagnostic logs without reviewing them. This notice applies to the supplied build only.

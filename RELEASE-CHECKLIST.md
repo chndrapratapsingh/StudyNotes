@@ -1,0 +1,11 @@
+# Before publishing
+- Compile the Inno Setup recipe on Windows and test install/uninstall as a standard user.
+- Test clean installation and upgrade from 3.4 with backed-up real data.
+- Test multiple boards, close/reopen/delete, dates, tick/untick, resizing, scrolling, lock and restart persistence.
+- Test startup opt-in/out, display scaling, multi-monitor positioning and corrupted data recovery.
+- Verify installer and app with Windows Defender; sign installer if possible. Do not instruct users to bypass security warnings.
+- Choose license, publisher identity and support contact; add LICENSE if open source.
+- Publish installer, SHA256 checksum, release notes and screenshots after tests pass.
+- Run Test-Schedule.ps1 on Windows PowerShell 5.1. Test both future and past date ranges, deadline today, no dates, all tasks done, and daily-target rounding.
+- Verify adding/removing/ticking/unticking tasks and saving dates updates only the intended board. Leave boards open across midnight and verify refresh within a minute.
+- Verify narrow and minimum-height windows, custom foreground/background colors, resizing and scrolling with the new status panel visible.

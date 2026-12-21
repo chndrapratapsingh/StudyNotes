@@ -1,0 +1,28 @@
+# Installer build output
+dist/
+build/
+*.exe
+*.msi
+
+# Local user data (never commit personal notes)
+boards.json
+boards.json.*
+progress.json
+progress.json.*
+appearance.json
+appearance.json.*
+*.log
+*.tmp
+*.bak
+*.backup-*
+*.recovery-*
+GateDesktopTracker/
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+.env
+.env.*
